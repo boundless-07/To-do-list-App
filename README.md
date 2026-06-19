@@ -28,7 +28,7 @@ A simple desktop to-do list application built with Python's Tkinter library. Add
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/boundless-07/todo-list-app.git
+   git clone https://github.com/boundless-07/To-do-list-App.git
    cd todo-list-app
    ```
 
