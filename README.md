@@ -12,7 +12,7 @@ A simple desktop to-do list application built with Python's Tkinter library. Add
 
 ## Screenshot
 
-*(Add a screenshot here once you have one — drag an image into the repo and reference it like `![App screenshot](screenshot.png)`)*
+![App screenshot](sc.png)`)*
 
 ## Requirements
 
@@ -28,13 +28,13 @@ A simple desktop to-do list application built with Python's Tkinter library. Add
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/your-username/todo-list-app.git
+   git clone https://github.com/boundless-07/todo-list-app.git
    cd todo-list-app
    ```
 
 2. Run the app:
    ```bash
-   python todo_app.py
+   python todoapp.py
    ```
 
 ## Usage
@@ -52,7 +52,7 @@ todo-list-app/
 ├── LICENSE
 ├── .gitignore
 ├── requirements.txt
-└── todo_app.py
+└── todoapp.py
 ```
 
 ## Possible Improvements
